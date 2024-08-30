@@ -9,8 +9,7 @@ Thiago -
 Descrição do Projeto:
 "+Apoio" é um sistema web e mobile destinado a gerenciar e acompanhar dados de saúde pessoal. O sistema permitirá que usuários registrem informações relacionadas à saúde, como consultas médicas, medicamentos, resultados de exames, histórico de doenças, entre outros. Além disso, o sistema enviará lembretes automáticos para consultas e horários de medicamentos, visando auxiliar na organização e monitoramento da saúde dos usuários.
 
-                                                     Detalhamento das Seções do Documento - 
-
+-Detalhamento das Seções do Documento - 
 
 1. Interessados: 
 o Usuários finais: Indivíduos que desejam monitorar sua saúde pessoal.
