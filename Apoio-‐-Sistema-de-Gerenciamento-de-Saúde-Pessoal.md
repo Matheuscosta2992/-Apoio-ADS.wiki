@@ -52,6 +52,8 @@ Casos de Uso Principais: Registro de dados, agendamento de consultas, gerenciame
 
  Atores: Usuário.
 
+
+
  Fluxo Principal: O usuário acessa a agenda, seleciona uma data e horário, e confirma a consulta.
 
 Ferramentas e Tecnologias
