@@ -54,3 +54,13 @@ Casos de Uso Principais: Registro de dados, agendamento de consultas, gerenciame
 
  Fluxo Principal: O usuário acessa a agenda, seleciona uma data e horário, e confirma a consulta.
 
+Ferramentas e Tecnologias
+Frontend: React ou Angular para o desenvolvimento da interface.
+Backend: Node.js ou Django para a lógica de negócios.
+Banco de Dados: MySQL ou MongoDB para armazenar os dados.
+Mobile: Flutter ou React Native para o aplicativo mobile.
+Gerenciamento de Projeto: Trello ou 
+Repositório de Código: GitHub 
+
+
+
