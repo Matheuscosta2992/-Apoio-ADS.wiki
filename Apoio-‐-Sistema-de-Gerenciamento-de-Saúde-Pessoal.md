@@ -71,4 +71,13 @@ Gerenciamento de Projeto: Trello ou
 Repositório de Código: GitHub 
 
 
+--Diagrama de Classe de Projeto: 
+
+![diagrama de classe de projeto](https://github.com/user-attachments/assets/9a29a3e8-fcd1-474c-bdb6-ee48dae57c22)
+
+
+--Diagrama de Sequencia: 
+
+![Imagem do WhatsApp de 2024-08-30 à(s) 14 01 57_7f444b63](https://github.com/user-attachments/assets/d749ddc0-f105-4207-bfe1-6c8edb29fbb7)
+
 
