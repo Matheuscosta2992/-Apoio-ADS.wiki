@@ -12,23 +12,23 @@ Descrição do Projeto:
 -Detalhamento das Seções do Documento - 
 
 1. Interessados: 
-o Usuários finais: Indivíduos que desejam monitorar sua saúde pessoal.
-o Profissionais de saúde: Médicos e enfermeiros que podem acessar os dados dos pacientes (com autorização).
-o Desenvolvedores: Equipe de desenvolvimento que implementará e manterá o sistema.
-o Patrocinadores: Instituições de saúde ou empresas interessadas em promover o sistema.
+Usuários finais: Indivíduos que desejam monitorar sua saúde pessoal.
+Profissionais de saúde: Médicos e enfermeiros que podem acessar os dados dos pacientes (com autorização).
+Desenvolvedores: Equipe de desenvolvimento que implementará e manterá o sistema.
+Patrocinadores: Instituições de saúde ou empresas interessadas em promover o sistema.
 
 2. Objetivos Funcionais:
-o Registro de Informações de Saúde: Permitir que usuários registrem dados como histórico de doenças, exames realizados, e medicamentos tomados.
-o Agendamento de Consultas: Implementar uma funcionalidade para agendar e monitorar consultas médicas.
-o Lembretes Automáticos: Enviar lembretes para a tomada de medicamentos e consultas agendadas.
-o Acesso Seguro: Garantir que o acesso aos dados seja feito apenas por usuários autorizados.
-o Visualização de Dados: Prover gráficos e relatórios para visualização dos dados de saúde ao longo do tempo.
+Registro de Informações de Saúde: Permitir que usuários registrem dados como histórico de doenças, exames realizados, e medicamentos tomados.
+Agendamento de Consultas: Implementar uma funcionalidade para agendar e monitorar consultas médicas.
+Lembretes Automáticos: Enviar lembretes para a tomada de medicamentos e consultas agendadas.
+Acesso Seguro: Garantir que o acesso aos dados seja feito apenas por usuários autorizados.
+Visualização de Dados: Prover gráficos e relatórios para visualização dos dados de saúde ao longo do tempo.
 
 3. Objetivos Não-Funcionais:
-o Segurança: Implementar criptografia para proteger os dados sensíveis dos usuários.
-o Usabilidade: Desenvolver uma interface intuitiva e fácil de usar, com design responsivo.
-o Desempenho: Garantir que o sistema seja rápido e eficiente, mesmo com grandes volumes de dados.
-o Compatibilidade: O sistema deve ser compatível com múltiplos dispositivos (desktop, tablets, smartphones).
+Segurança: Implementar criptografia para proteger os dados sensíveis dos usuários.
+Usabilidade: Desenvolver uma interface intuitiva e fácil de usar, com design responsivo.
+Desempenho: Garantir que o sistema seja rápido e eficiente, mesmo com grandes volumes de dados.
+Compatibilidade: O sistema deve ser compatível com múltiplos dispositivos (desktop, tablets, smartphones).
 
 4. Diagrama de Casos de Uso:
 
