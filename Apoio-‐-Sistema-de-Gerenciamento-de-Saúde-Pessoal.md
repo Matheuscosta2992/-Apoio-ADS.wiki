@@ -40,7 +40,7 @@ Compatibilidade: O sistema deve ser compatível com múltiplos dispositivos (des
 
 Casos de Uso Principais: Registro de dados, agendamento de consultas, gerenciamento de lembretes, visualização de histórico de saúde, entre outros.
 
-5.	Descrição Detalhada dos Casos de Uso Principais
+5.Descrição Detalhada dos Casos de Uso Principais
  Registro de Dados de Saúde:
  Atores: Usuário.
 
