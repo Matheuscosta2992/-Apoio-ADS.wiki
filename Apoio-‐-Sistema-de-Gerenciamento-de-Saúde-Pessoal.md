@@ -43,9 +43,14 @@ Casos de Uso Principais: Registro de dados, agendamento de consultas, gerenciame
 5.	Descrição Detalhada dos Casos de Uso Principais
  Registro de Dados de Saúde:
  Atores: Usuário.
+
  Fluxo Principal: O usuário acessa o sistema, navega até a seção de "Registro de Saúde", insere os dados necessários e salva as informações 
+
  Fluxos Alternativos: Caso o usuário insira dados incorretos, o sistema emite uma mensagem de erro e solicita correção.
+
  Agendamento de Consultas:
+
  Atores: Usuário.
+
  Fluxo Principal: O usuário acessa a agenda, seleciona uma data e horário, e confirma a consulta.
 
